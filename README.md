@@ -4,7 +4,8 @@
 
 **Quick Links:** [View Maps](https://ee-speckerfelix.projects.earthengine.app/view/global-trait-maps) | [Download Data](https://doi.org/10.5281/zenodo.19366930) | [Python Package](https://pypi.org/project/gee-biophys/) | [GEE JavaScript API Examples](https://code.earthengine.google.com/?scriptPath=users%2Fspeckerf%2Fopen-earth-public%3As2biophys-analysis-v3) | [GEE Python API Examples](https://github.com/speckerf/world-reforestation-monitor/blob/main/notebooks/s2biophys_analysis_gee_python_api.ipynb)
 
-> **Status:** Under review - preprint available soon
+> **Citation:**
+> Specker, F., Schweiger, A. K., Féret, J.-B., Brown, L. A., Lauber, T., El Khoury, C., Dash, J., Grousset, R., Gielen, B., Crowther, T. W., & van den Hoogen, J. (2026). Advancing ecosystem monitoring with global high-resolution maps of vegetation biophysical properties. One Earth. https://doi.org/10.1016/j.oneear.2026.101932
 
 ## Table of Contents
 - [Quick Start](#quick-start)
@@ -242,11 +243,9 @@ python -m train_pipeline.optunaTraining
 
 ## Citation
 
-> **Note:** This work is currently under peer review. Please check for updates and cite the published version when available.
+If you use S2BIOPHYS in your research or applications, please cite the accompanying publication.
 
-If you use this dataset or code now, please cite the current preprint:
-
-> Specker, F., Schweiger, A. K., Féret, J.-B., et al. (2026). *Advancing Ecosystem Monitoring with Global High-Resolution Maps of Vegetation Biophysical Properties*. Research Square, Version 2. https://doi.org/10.21203/rs.3.rs-6343364/v2
+> Specker, F., Schweiger, A. K., Féret, J.-B., Brown, L. A., Lauber, T., El Khoury, C., Dash, J., Grousset, R., Gielen, B., Crowther, T. W., & van den Hoogen, J. (2026). Advancing ecosystem monitoring with global high-resolution maps of vegetation biophysical properties. One Earth. https://doi.org/10.1016/j.oneear.2026.101932
 
 ## License
 
